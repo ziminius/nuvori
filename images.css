@@ -1,0 +1,33 @@
+/* Shared v2 photography: preserve the full generated composition in every screen. */
+.product-visual:has(.has-generated-image){aspect-ratio:.88}
+.seller-poster.has-generated-image{--photo-heading:51px;--photo-footer:23px;background:var(--poster-bg)}
+.seller-poster.has-generated-image:after{display:none}
+.has-generated-image .poster-main{top:var(--photo-heading);bottom:var(--photo-footer);left:0;right:0;height:calc(100% - var(--photo-heading) - var(--photo-footer));width:100%;object-fit:contain;object-position:center;background:#fff;mix-blend-mode:normal}
+.has-generated-image .seller-poster-top{top:8px;left:9px;right:9px;transform:none;min-height:36px}
+.has-generated-image .seller-poster-top>span{font-size:17px;line-height:1.15;letter-spacing:-.9px}
+.has-generated-image .seller-poster-top>small{font-size:6px;line-height:1.3;padding:2px 4px;margin-top:3px;max-width:73%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle}
+.photo-badge{position:absolute;right:0;bottom:0;font-size:8px;font-weight:900;border:1px solid var(--poster-ink);padding:2px 4px;background:var(--poster-accent);color:var(--poster-ink);border-radius:2px;line-height:1.2;transform:rotate(-4deg)}
+.has-generated-image .seller-poster-bottom{height:var(--photo-footer);padding:4px 7px;line-height:1;align-items:center}
+.seller-poster.poster-large.has-generated-image{--photo-heading:91px;--photo-footer:39px}
+.poster-large.has-generated-image .seller-poster-top{top:16px;left:19px;right:19px;min-height:63px}
+.poster-large.has-generated-image .seller-poster-top>span{font-size:35px;letter-spacing:-1.9px;line-height:1.1}
+.poster-large.has-generated-image .seller-poster-top>small{font-size:11px;padding:4px 7px;margin-top:7px;max-width:75%}
+.poster-large.has-generated-image .photo-badge{font-size:14px;padding:4px 7px;bottom:0}
+.poster-large.has-generated-image .seller-poster-bottom{font-size:12px;padding:8px 13px}
+.poster-large.has-generated-image .seller-poster-bottom>b{font-size:10px}
+.detail-image>img,.cart-image>img,.checkout-item-image>img,.thumbnail>img,.bundle-push img,.cart-boost img{object-fit:contain;object-position:center;background:white}
+.cart-image,.checkout-item-image,.thumbnail{background:#fff}
+.story-photo img{object-fit:contain;background:#fff}
+.hero-feature>img{object-fit:contain;background:#fff;object-position:center}
+.hero-feature:after{background:linear-gradient(180deg,#fff2 0%,transparent 28%,transparent 72%,#fffc 100%)}
+.rush-bottom .has-generated-image{--photo-heading:47px;--photo-footer:21px}
+.rush-bottom .has-generated-image .seller-poster-top>span{font-size:15px}
+.rush-bottom .has-generated-image .seller-poster-top>small{font-size:5px}
+.rush-bottom .has-generated-image .photo-badge{font-size:6px}
+@media(min-width:1450px){.has-generated-image .seller-poster-top>span{font-size:18px}.poster-large.has-generated-image .seller-poster-top>span{font-size:41px}.seller-poster.poster-large.has-generated-image{--photo-heading:99px}}
+@media(max-width:860px){.has-generated-image .seller-poster-top>span{font-size:18px}.seller-poster.poster-large.has-generated-image{--photo-heading:81px;--photo-footer:34px}.poster-large.has-generated-image .seller-poster-top{top:14px;left:15px;right:15px;min-height:56px}.poster-large.has-generated-image .seller-poster-top>span{font-size:29px}.poster-large.has-generated-image .seller-poster-top>small{font-size:9px;padding:3px 6px}.poster-large.has-generated-image .photo-badge{font-size:11px;padding:3px 6px}.poster-large.has-generated-image .seller-poster-bottom{font-size:10px}}
+@media(max-width:640px){.seller-poster.has-generated-image{--photo-heading:47px;--photo-footer:21px}.has-generated-image .seller-poster-top{top:7px;left:7px;right:7px;min-height:33px}.has-generated-image .seller-poster-top>span{font-size:15px;letter-spacing:-.8px}.has-generated-image .seller-poster-top>small{font-size:5px;padding:2px 3px;margin-top:3px;max-width:73%}.photo-badge{font-size:6px;padding:2px 3px}.has-generated-image .seller-poster-bottom{font-size:6px;padding:4px 6px}.seller-poster.poster-large.has-generated-image{--photo-heading:85px;--photo-footer:35px}.poster-large.has-generated-image .seller-poster-top{top:15px;left:16px;right:16px;min-height:57px}.poster-large.has-generated-image .seller-poster-top>span{font-size:31px}.poster-large.has-generated-image .seller-poster-top>small{font-size:10px;padding:4px 6px;margin-top:6px}.poster-large.has-generated-image .photo-badge{font-size:12px;padding:3px 6px}.poster-large.has-generated-image .seller-poster-bottom{font-size:10px;padding:7px 12px}.poster-large.has-generated-image .seller-poster-bottom>b{font-size:9px}}
+@media(max-width:370px){.has-generated-image .seller-poster-top>span{font-size:13px}.has-generated-image .seller-poster-top>small{font-size:4px}.photo-badge{font-size:5px}.poster-large.has-generated-image .seller-poster-top>span{font-size:27px}.poster-large.has-generated-image .seller-poster-top>small{font-size:8px}.poster-large.has-generated-image .photo-badge{font-size:10px}}
+
+/* Unframed product photographs; promotional copy stays outside the photo. */
+.product-visual:has(.photo-only){aspect-ratio:1}.seller-poster.photo-only{background:#fff;--photo-heading:0px;--photo-footer:0px}.photo-only .poster-main{inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff}.photo-only:after{display:none}.rush-bottom .photo-only{--photo-heading:0px;--photo-footer:0px}
